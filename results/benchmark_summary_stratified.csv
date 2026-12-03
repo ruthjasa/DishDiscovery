@@ -1,0 +1,7 @@
+Query Subset,Model,Precision@10,MAP,NDCG@10
+Unfiltered Queries (N=6),TF-IDF Baseline,0.9833,0.9797,0.7042
+Unfiltered Queries (N=6),Field-Weighted BM25F,1.0,1.0,0.8609
+Filtered Queries (N=14),TF-IDF Baseline,0.5857,0.6681,0.4671
+Filtered Queries (N=14),Field-Weighted BM25F,0.9571,0.9723,0.8105
+Overall Benchmark (N=20),TF-IDF Baseline,0.705,0.7616,0.5383
+Overall Benchmark (N=20),Field-Weighted BM25F,0.97,0.9806,0.8256
